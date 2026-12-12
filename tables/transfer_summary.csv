@@ -1,0 +1,13 @@
+roster,priority,places,groups,observed_discrepancies,initial_distance_prefix,last_discovery,upper_at_discovery,homogeneity,certification,gap,complete_prefixes,identified,issued_positive,first_tenth_n,first_tenth_discrepancies,certification_saved_vs_distance,discovery_delay_vs_distance
+FY2016_rounded,distance,3066,48,119,0,3066,0,3031,3066,0,3066,3062,709,307,56,0,0
+FY2016_rounded,mode_last,3066,48,119,0,3066,0,671,3066,0,3066,3064,709,307,56,0,0
+FY2016_rounded,distance10_then_mode_last,3066,48,119,307,3066,0,834,3066,0,3066,3064,709,307,56,0,0
+FY2016_unrounded,distance,3066,48,120,0,3066,0,3031,3066,0,3066,3062,709,307,57,0,0
+FY2016_unrounded,mode_last,3066,48,120,0,3066,0,670,3066,0,3066,3064,709,307,57,0,0
+FY2016_unrounded,distance10_then_mode_last,3066,48,120,307,3066,0,834,3066,0,3066,3064,709,307,57,0,0
+FY2016_without_Imperial,distance,3065,48,118,0,3065,0,3031,3065,0,3065,3059,709,307,56,0,0
+FY2016_without_Imperial,mode_last,3065,48,118,0,3019,0,671,3019,0,3065,3019,709,307,56,46,-46
+FY2016_without_Imperial,distance10_then_mode_last,3065,48,118,307,3019,0,834,3019,0,3065,3019,709,307,56,46,-46
+FY2022_latest,distance,3132,50,134,0,2645,14,3091,3091,446,3127,3091,438,314,91,0,0
+FY2022_latest,mode_last,3132,50,134,0,2659,0,418,2659,0,3128,2659,438,314,91,432,14
+FY2022_latest,distance10_then_mode_last,3132,50,134,314,2670,0,590,2670,0,3128,2670,438,314,91,421,25

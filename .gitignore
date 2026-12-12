@@ -1,0 +1,6 @@
+/assets/
+/replay_results/
+/.nc-replay-*/
+/.venv/
+__pycache__/
+*.pyc

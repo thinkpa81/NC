@@ -1,0 +1,169 @@
+{
+  "input_archives": {
+    "03_NC_Supplementary_Data_1_261119_v3.zip": "7b3abcb62987f88d0aea67a7c6854cb0da731c0fc05d3613f9bafd4f0a706a48",
+    "03b_NC_Supplementary_Data_2_261202.zip": "eba0f762c611024786a46436423c368b322ca17d43c2ecd544ab087bd60bab44",
+    "04_NC_Supplementary_Software_1_261119_v3.zip": "24f5ab6aee47d3f76c17ee31a69eb7f3498a80952cd8d323ef465a8890d0d3da",
+    "04b_NC_Supplementary_Software_2_261202.zip": "b82ce8224986ae724143e7828f25b17f7acbd457e0f775bff6429a3ed53b410d"
+  },
+  "unpack_software": {
+    "original1": "04_NC_Supplementary_Software_1_261119_v3.zip",
+    "original2": "04b_NC_Supplementary_Software_2_261202.zip"
+  },
+  "steps": [
+    {
+      "script": "scripts/check_policy_exposure.py",
+      "arguments": [
+        "--data",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--software",
+        "{assets}/04_NC_Supplementary_Software_1_261119_v3.zip",
+        "--out",
+        "{out}/exposure"
+      ]
+    },
+    {
+      "script": "scripts/rd_design_sensitivity.py",
+      "arguments": [
+        "--eu",
+        "{out}/exposure/eu_policy_exposure_by_id.csv",
+        "--out",
+        "{out}/exposure/rd_bandwidth_composition.csv"
+      ]
+    },
+    {
+      "script": "scripts/plot_exposure_figure.py",
+      "arguments": [
+        "--eu",
+        "{out}/exposure/eu_policy_exposure_by_id.csv",
+        "--out",
+        "{out}/figure1"
+      ],
+      "numeric_arguments": [
+        "--data-only"
+      ]
+    },
+    {
+      "script": "scripts/extract_fy2016_pdf.py",
+      "arguments": [
+        "--data-one",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--roster",
+        "{data}/inputs/geography/DOL_FY2016_roster.pdf",
+        "--out",
+        "{out}/printed_rows/fy2016_pdf_rows.csv"
+      ]
+    },
+    {
+      "script": "scripts/geography_replay.py",
+      "arguments": [
+        "--supplementary",
+        "{assets}",
+        "--rows",
+        "{out}/printed_rows/fy2016_pdf_rows.csv",
+        "--out",
+        "{out}/geography"
+      ]
+    },
+    {
+      "script": "scripts/reproduce_stopping.py",
+      "arguments": [
+        "--data",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--data2",
+        "{assets}/03b_NC_Supplementary_Data_2_261202.zip",
+        "--out",
+        "{out}/stopping"
+      ],
+      "plot_arguments": [
+        "--plot"
+      ]
+    },
+    {
+      "script": "scripts/replicate_fy2017_2021.py",
+      "arguments": [
+        "--data-one",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--software-one",
+        "{original1}",
+        "--software-two",
+        "{original2}",
+        "--rosters",
+        "{data}/inputs/transfer",
+        "--out",
+        "{out}/transfer"
+      ]
+    },
+    {
+      "script": "scripts/replay_late_lsa.py",
+      "arguments": [
+        "--data-one",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--software-one",
+        "{original1}",
+        "--software-two",
+        "{original2}",
+        "--rosters",
+        "{data}/inputs/late",
+        "--out",
+        "{out}/late"
+      ]
+    },
+    {
+      "script": "scripts/verify_transfer_endpoints.py",
+      "arguments": [
+        "--early",
+        "{out}/transfer",
+        "--late",
+        "{out}/late"
+      ]
+    },
+    {
+      "script": "scripts/make_transfer_table.py",
+      "arguments": [
+        "--early",
+        "{out}/transfer",
+        "--late",
+        "{out}/late",
+        "--out",
+        "{out}/annual_table/Supplementary_Table_42.csv"
+      ]
+    },
+    {
+      "script": "scripts/fy2023_state_linkage.py",
+      "arguments": [
+        "--source",
+        "{data}/inputs/late/FY2023_corrected_sheet_cells.json.txt",
+        "--late",
+        "{out}/late",
+        "--out",
+        "{out}/state_linkage/fy2023_state_linkage.csv"
+      ]
+    },
+    {
+      "script": "scripts/verify_historical_paths.py",
+      "arguments": [
+        "--data1",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--data2",
+        "{assets}/03b_NC_Supplementary_Data_2_261202.zip",
+        "--early",
+        "{out}/transfer",
+        "--late",
+        "{out}/late",
+        "--out",
+        "{out}/robustness/annual_last_discrepancies.csv"
+      ]
+    },
+    {
+      "script": "scripts/verify_count_and_sampling.py",
+      "arguments": [
+        "--data1",
+        "{assets}/03_NC_Supplementary_Data_1_261119_v3.zip",
+        "--risk",
+        "{out}/stopping/randomized_audit.csv",
+        "--out",
+        "{out}/robustness"
+      ]
+    }
+  ]
+}
