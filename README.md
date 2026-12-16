@@ -17,6 +17,19 @@ The eight-region example reports the last discovery of a discrepancy (D), identi
 
 The table check verifies the Source Data archive and calculates comparisons from Table 2 and Supplementary Tables 14, 15, 19 and 42. For the latest fiscal year 2022 estimates, switching from distance order to the two-stage order changes D by +25 and C by −421 checks. Both orders use the same statistical edition. Performance varies across historical rosters, metrics and panels.
 
+## Recreate Figures 1 and 2
+
+The [figure script](code/render_figures.py) reads the two corresponding CSV files directly from Source Data. It checks their SHA-256 hashes and writes one vector PDF and one 450 dpi PNG for each figure. The PDFs contain editable text. The script requires no external data downloads.
+
+From the repository root, run these commands in a Python 3.12 environment.
+
+```sh
+python -m pip install -r requirements.txt
+python code/render_figures.py source_data/03a_NC_Source_Data_261202_v3.zip --out Figures
+```
+
+Panel 1a uses stacked bars to compare the published and reconstructed categories. The labels in panel 2a are explained in the manuscript legend. The numerical analysis and all 57 Source Data files are unchanged from [the analysis release](https://github.com/thinkpa81/NC/tree/7d3c145d97c8e05dd576e9918778b3ee317e451f).
+
 ## Files
 
 | Path | Purpose |
