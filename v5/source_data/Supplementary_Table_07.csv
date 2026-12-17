@@ -1,0 +1,9 @@
+fiscal_year,source,direction,evidence,discrepancies
+FY2016,2017 reconstruction,issued only,Administrative reason unresolved in the linked evidence,20
+FY2016,2017 reconstruction,screen only,Administrative reason unresolved in the linked evidence,36
+FY2016,2017 reconstruction,screen only,Balance entry changes the geography target,56
+FY2016,2017 reconstruction,screen only,Local designation with an explicitly named parent county,7
+FY2022,early,issued only,Administrative reason unresolved in the linked evidence,1
+FY2022,latest,issued only,Administrative reason unresolved in the linked evidence,1
+FY2022,latest,issued only,Later rate changed the screen relative to the early edition,63
+FY2022,latest,screen only,Later rate changed the screen relative to the early edition,70

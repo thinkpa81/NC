@@ -1,5 +1,13 @@
 # Source and licence notes
 
+## Version 261217_v5
+
+The [archive manifest](v5/ARCHIVE_SHA256SUMS.txt) records SHA-256 digests for the full study package. The [public subset](v5/archives/) contains current Source Data, Supplementary Software 4 and the Figure 4 plotting code. The [crosswalk](v5/source_data/README.txt) describes the current numbering. The historical Source Data archive nested in Software 4 is an unchanged computational input.
+
+The paired bounds, separate-order comparison and modal-tie sensitivity were added retrospectively. The economic and rainfall results concern research-defined lists. See the [panel descriptions](v5/software4/research/README_research_lists.md) and [policy calculation notes](v5/software4/policy/README.md). The examination of published rosters masks individual assignments after counting group totals. The checks measure records opened, with no measured administrative costs or payment changes.
+
+## Original study materials
+
 The checksums in [RELEASE_SHA256SUMS.txt](RELEASE_SHA256SUMS.txt) identify the nine original archives. The display-level Source Data file is included here. Other paths below refer to the separately supplied research materials and additional source-verification archives. The numerical launcher uses the original archive names.
 
 | Agency or series | Trace the exact file or edition |

@@ -1,0 +1,5 @@
+Restriction,Half-width (index points),Historical scores covered,Possible further differences at 23¹,First check with upper bound zero,Checks after last difference
+Retained summaries only,Unbounded,236/236,103,219,196
+Intermediate maximum,12.255,234/236,—,—,—
+Twice the intermediate maximum,24.509,236/236,64,129,106
+Realised endpoint maximum,17.099,236/236,62,126,103

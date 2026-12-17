@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite this software and its accompanying author manuscript when using these audit results."
+message: "Please cite the accompanying study and identify the exact version of these reproduction materials."
+title: "Verifying historical classifications from revised statistics and aggregate counts"
 type: software
-title: "Recovering historical policy eligibility from revised regional statistics: replication software and data"
+version: "261217_v5"
 authors:
   - family-names: Jang
     given-names: Soonho
@@ -11,11 +12,11 @@ authors:
     given-names: Eung-Kyo
     orcid: "https://orcid.org/0000-0003-3622-3241"
     affiliation: "Dankook University"
-version: "8.0.2"
-license: MIT
 keywords:
-  - regional policy
-  - administrative eligibility
-  - reproducibility
-  - partial identification
+  - historical classifications
   - official statistics
+  - inspection orders
+  - partial identification
+  - reproducibility
+license: MIT
+repository-code: "https://github.com/thinkpa81/NC"

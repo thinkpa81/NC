@@ -1,0 +1,14 @@
+panel,case,roster,n,minimum,maximum,observed,C_T,C_M
+anchor,EU_issued,Europe,236,0,0,0,76,76
+anchor,US_issued_FY2022,FY2022 early,3132,0,152,152,584,432
+anchor,FY2022_latest,FY2022 latest,3132,-2526,2244,11,2670,2659
+additional,FY2016_rounded,FY2016,3066,-588,500,0,3066,3066
+additional,FY2017_whole_rounded_2dp,FY2017,3058,-7,922,0,3058,3058
+additional,FY2018_whole_exact,FY2018,3058,-143,2,0,3058,3058
+additional,FY2019_whole_exact,FY2019,3058,-2181,1344,0,3058,3058
+additional,FY2020_whole_exact,FY2020,3058,0,196,196,530,334
+additional,FY2021_whole_exact,FY2021,3058,0,206,206,432,226
+additional,FY2023_whole_rounded_2dp,FY2023,3066,-2,0,0,3066,3066
+additional,FY2024_whole_rounded_2dp,FY2024,3066,0,142,135,453,318
+additional,FY2025_whole_rounded_2dp,FY2025,3066,0,248,248,347,99
+additional,FY2026_whole_rounded_2dp,FY2026,3058,0,196,196,357,161

@@ -1,0 +1,14 @@
+panel,case,n,min_C_M,max_C_M,min_C_T,max_C_T,separate_lower,separate_upper,paired_lower,paired_upper,paired_order
+anchor,EU_issued,236,76,235,76,235,-159,159,0,0,always_tied
+anchor,US_issued_FY2022,3132,432,3132,584,3132,-2548,2700,0,152,M_never_later
+anchor,FY2022_latest,3132,608,3132,606,3132,-2526,2524,-2526,2244,either_can_finish_first
+additional,FY2016_rounded,3066,1954,3066,1956,3066,-1110,1112,-588,500,either_can_finish_first
+additional,FY2017_whole_rounded_2dp,3058,2104,3058,2097,3058,-961,954,-7,922,either_can_finish_first
+additional,FY2018_whole_exact,3058,2179,3058,2181,3058,-877,879,-143,2,either_can_finish_first
+additional,FY2019_whole_exact,3058,864,3058,869,3058,-2189,2194,-2181,1344,either_can_finish_first
+additional,FY2020_whole_exact,3058,334,3058,530,3058,-2528,2724,0,196,M_never_later
+additional,FY2021_whole_exact,3058,226,3058,432,3058,-2626,2832,0,206,M_never_later
+additional,FY2023_whole_rounded_2dp,3066,940,3066,938,3066,-2128,2126,-2,0,T_never_later
+additional,FY2024_whole_rounded_2dp,3066,311,3066,453,3066,-2613,2755,0,142,M_never_later
+additional,FY2025_whole_rounded_2dp,3066,99,3066,347,3066,-2719,2967,0,248,M_never_later
+additional,FY2026_whole_rounded_2dp,3058,161,3057,357,3057,-2700,2896,0,196,M_never_later

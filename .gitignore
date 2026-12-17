@@ -4,3 +4,13 @@
 /.venv/
 __pycache__/
 *.pyc
+
+# Locally supplied inputs and generated replay directories
+/Figures/
+/figures_v5/
+/replay_v5/
+/tiny_v5/
+/v5/archives/*.zip
+!/v5/archives/03a_NC_Source_Data_261217_v5.zip
+!/v5/archives/04d_NC_Supplementary_Software_4_261217_v5.zip
+!/v5/archives/06c_NC_Figure_4_Code_261217_v5.zip

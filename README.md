@@ -1,60 +1,52 @@
-# Recovering historical policy eligibility from revised regional statistics
+# Verifying historical classifications from revised statistics and aggregate counts
 
-Soonho Jang and Eung-Kyo Suh
+**Soonho Jang and Eung-Kyo Suh** · Research software and Source Data · **261217_v5**
 
-This repository contains the study's analysis scripts, a worked example and the data underlying the figures and tables. We compare reconstructed categories with historical European Union funding decisions and United States county designations. The results concern agreement with published decisions and checks of historical records.
+How many individual records must be checked to establish that a reconstructed list contains no further discrepancies? This study compares two fixed inspection orders on the same unknown list, given exact group counts and free assignment of reference categories within each group. Published European funding decisions and US county designations provide retrospective tests. Exploratory comparisons cover payroll employment, income, population and rainfall.
 
-## Inspect the results without downloading external data
+## Run the public checks
 
-Run these commands from the repository root with Python 3.12. They use the standard library.
+From the repository root, run the following commands with Python 3.12 and the standard library. They work offline on a fresh checkout.
 
 ```sh
-python code/analyses/scripts/demo_roster.py
-python check_tables.py
+python v5/verify.py
+python v5/software4/run_checks.py --demo
+python v5/cost_check.py
 ```
 
-The eight-region example reports the last discovery of a discrepancy (D), identification of all remaining labels (I) and certification of agreement among unchecked records (C). The two orders give (2, 5, 5) and (8, 4, 8).
+The first command checks the three published ZIP files and their extracted contents, then traces the 24 display CSVs to the original extracts and the archived calculations. The eight-region demonstration reports last physical discovery, identification of the remaining labels and certification of agreement in that order. Its two inspection orders give (2, 5, 5) and (8, 4, 8). The final command checks the extension to known cumulative costs by enumerating assignments within simulated configurations.
 
-The table check verifies the Source Data archive and calculates comparisons from Table 2 and Supplementary Tables 14, 15, 19 and 42. For the latest fiscal year 2022 estimates, switching from distance order to the two-stage order changes D by +25 and C by −421 checks. Both orders use the same statistical edition. Performance varies across historical rosters, metrics and panels.
+## Read the comparisons
 
-## Recreate Figures 1 and 2
+The [Figure 4 data](v5/source_data/Figure_4.csv) give checks under two-stage inspection minus checks under immediate deferral of the most frequent reconstructed category. A negative value favours two-stage inspection. The endpoints are attainable differences conditional on the counts and priorities. They carry no probability weights.
 
-The [figure script](code/render_figures.py) reads the two corresponding CSV files directly from Source Data. It checks their SHA-256 hashes and writes one vector PDF and one 450 dpi PNG for each figure. The PDFs contain editable text. The script requires no external data downloads.
+| Result | Files |
+| --- | --- |
+| Exact comparison of two orders | [Derivation](v5/software4/orders/ORDER_BOUNDS.md) · [Algorithm](v5/software4/orders/possible_order_gains.py) · [Figure 4 PDF](v5/figure4/Figure_4.pdf) |
+| Early detection and checks to certify agreement | [Supplementary Table 10a](v5/source_data/Supplementary_Table_10.csv) |
+| Separate bounds and paired bounds on the same list | [Supplementary Table 10b](v5/source_data/Supplementary_Table_10b.csv) · [Method](v5/software4/paired_comparison/) |
+| Sensitivity to the rule for tied modal categories | [Supplementary Table 10c](v5/source_data/Supplementary_Table_10c.csv) · [Method](v5/software4/modal_ties/) |
+| Economic and rainfall lists | [Table 3](v5/source_data/Table_3.csv) · [Supplementary Table 13](v5/source_data/Supplementary_Table_13.csv) |
+| Current study files | [24 CSVs and crosswalk](v5/source_data/) · [Software 4](v5/software4/) · [Figure 4 code](v5/figure4/) · [Downloadable archives](v5/archives/) |
 
-From the repository root, run these commands in a Python 3.12 environment.
+Under the primary rule, a tie for the highest frequency is resolved by deferring the lowest category code. For Europe each order separately permits 76 to 235 checks, but the orders tie on every compatible common list. Deferring the highest code instead changes the European bounds to −64 and +39. Across 13 comparisons, reversing the convention changes the bounds in six cases and the observed difference in two.
+
+See the [v5 reproduction guide](v5/README.md) for independent enumeration, figure generation and the full 13-output replay with the separately supplied inputs. The input archives remain subject to the providers’ terms. The public files exclude the third-party source collections and editorial correspondence.
+
+## Earlier analyses
+
+The [original analysis](https://github.com/thinkpa81/NC/tree/7d3c145d97c8e05dd576e9918778b3ee317e451f) and [Figures 1 and 2 workflow](https://github.com/thinkpa81/NC/tree/32f5e5a12da6a881ca28a3ee6a038f2aa691c645) remain available. The root-level `code/`, `tables/`, `source_data/`, `check_tables.py`, `reproduce.py` and `RELEASE_SHA256SUMS.txt` retain their historical numbering. Use [v5](v5/) for current display numbers. The first three main figure datasets match the corresponding earlier files byte for byte.
+
+To check the original tables and redraw Figures 1 and 2 from the original archive, run these commands in a separate Python 3.12 environment.
 
 ```sh
+python check_tables.py
 python -m pip install -r requirements.txt
 python code/render_figures.py source_data/03a_NC_Source_Data_261202_v3.zip --out Figures
 ```
 
-Panel 1a uses stacked bars to compare the published and reconstructed categories. The labels in panel 2a are explained in the manuscript legend. The numerical analysis and all 57 Source Data files are unchanged from [the analysis release](https://github.com/thinkpa81/NC/tree/7d3c145d97c8e05dd576e9918778b3ee317e451f).
+The [historical guide](https://github.com/thinkpa81/NC/blob/32f5e5a12da6a881ca28a3ee6a038f2aa691c645/README.md) documents restoration of the original study materials and the additional inputs for that workflow.
 
-## Files
+## Citation and terms
 
-| Path | Purpose |
-| --- | --- |
-| [Source Data](source_data/03a_NC_Source_Data_261202_v3.zip) | 57 original CSV files for 3 figures and 2 tables in the article and 10 figures and 42 tables in the supplement |
-| [tables](tables/) | Selected display data and two analysis summaries for browsing |
-| [code](code/) | Study launchers, ordering routines, example and supplementary analyses |
-| [SOURCES.md](SOURCES.md) | Source editions, historical geography, licences and protocol status |
-| [RELEASE_SHA256SUMS.txt](RELEASE_SHA256SUMS.txt) | Checksums of the nine original reference archives, including the Source Data file |
-| [CITATION.cff](CITATION.cff) | Credit for the authors' software |
-
-## Full numerical reproduction with the study materials
-
-The complete historical replay additionally uses Supplementary Data 1–3 and Supplementary Software 1–3 supplied separately with the manuscript. This public repository omits the full raw third-party collections and the editorial files. The display checks above work on a fresh clone.
-
-For the journal review package, keep the eight data and software ZIP files together and extract the reviewer kit into an immediate subdirectory. In that directory, follow `00_START_HERE.txt`. Run `python restore_review.py --download-source` or, for offline use, `python restore_review.py --source /path/to/county_unemploy.R`. The helper checks the hash of [Benjamin Skinner’s original extraction script](https://github.com/btskinner/county_unemploy/blob/2af5ec5892e688ca2af049a5e4e380efa2d0b0c5/county_unemploy.R) without executing it. This restores the original archive names and verifies the files. Use the resulting `assets` directory in the commands below. A user with the original six archives may instead place them directly in a local `assets` directory.
-
-Use a fresh Python 3.12 environment with the pinned dependencies. The study was tested with Python 3.12.16. Each output directory must be new.
-
-```sh
-python -m pip install -r requirements.txt
-python reproduce.py --assets /path/to/assets --out replay_results
-python reproduce.py --assets /path/to/assets --out replay_full --full
-```
-
-Both commands check the six required archives before analysis. The separate `--verify-only` option expects the full nine-archive reference collection, including the two additional original-workbook collections (13a and 13b). Neither collection is required to run the numerical analyses. The internal dates and identifiers in archived filenames refer to the original analysis versions.
-
-The MIT licence covers the authors' software. Source materials retain their providers' terms. Cite the specific Git commit used when reporting a reproduction.
+Cite the authors, version and exact commit used. See [CITATION.cff](CITATION.cff) and [SOURCES.md](SOURCES.md). The [MIT licence](LICENSE) covers the authors’ software. Data and third-party materials retain their original terms.

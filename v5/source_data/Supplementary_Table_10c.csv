@@ -1,0 +1,14 @@
+panel,case,n,tied_groups_M,tied_groups_T,lower_code_C_M,lower_code_C_T,lower_code_paired_lower,lower_code_paired_upper,lower_code_observed,higher_code_C_M,higher_code_C_T,higher_code_paired_lower,higher_code_paired_upper,higher_code_observed
+anchor,EU_issued,236,2,2,76,76,0,0,0,77,76,-64,39,-1
+anchor,US_issued_FY2022,3132,1,0,432,584,0,152,152,432,584,-2548,1684,152
+anchor,FY2022_latest,3132,0,2,2659,2670,-2526,2244,11,2659,2664,-2325,2522,5
+additional,FY2016_rounded,3066,0,3,3066,3066,-588,500,0,3066,3066,-137,1111,0
+additional,FY2017_whole_rounded_2dp,3058,1,0,3058,3058,-7,922,0,3058,3058,0,0,0
+additional,FY2018_whole_exact,3058,0,0,3058,3058,-143,2,0,3058,3058,-143,2,0
+additional,FY2019_whole_exact,3058,1,1,3058,3058,-2181,1344,0,3058,3058,-2194,861,0
+additional,FY2020_whole_exact,3058,0,0,334,530,0,196,196,334,530,0,196,196
+additional,FY2021_whole_exact,3058,0,0,226,432,0,206,206,226,432,0,206,206
+additional,FY2023_whole_rounded_2dp,3066,0,0,3066,3066,-2,0,0,3066,3066,-2,0,0
+additional,FY2024_whole_rounded_2dp,3066,0,0,318,453,0,142,135,318,453,0,142,135
+additional,FY2025_whole_rounded_2dp,3066,0,0,99,347,0,248,248,99,347,0,248,248
+additional,FY2026_whole_rounded_2dp,3058,0,0,161,357,0,196,196,161,357,0,196,196

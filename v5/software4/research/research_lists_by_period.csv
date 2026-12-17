@@ -1,0 +1,361 @@
+panel,period,order,n,groups,k,overlap,D,I,H,C,gap,changes,inspected10,hits10,inspected20,hits20
+UK payroll,2022-10,distance,179,41,18,5,169,159,91,169,0,26,18,8,36,14
+UK payroll,2022-10,modal_last,179,41,18,5,169,159,18,169,0,26,18,13,36,14
+UK payroll,2022-10,two_stage,179,41,18,5,169,159,28,169,0,26,18,8,36,14
+UK payroll,2022-11,distance,179,41,18,7,170,167,60,170,0,22,18,6,36,12
+UK payroll,2022-11,modal_last,179,41,18,7,170,167,18,170,0,22,18,11,36,12
+UK payroll,2022-11,two_stage,179,41,18,7,170,167,28,170,0,22,18,6,36,12
+UK payroll,2022-12,distance,179,41,18,7,153,153,61,153,0,22,18,5,36,10
+UK payroll,2022-12,modal_last,179,41,18,7,153,153,18,153,0,22,18,11,36,13
+UK payroll,2022-12,two_stage,179,41,18,7,153,153,26,153,0,22,18,5,36,13
+UK payroll,2023-01,distance,179,41,18,6,166,128,75,166,0,24,18,8,36,15
+UK payroll,2023-01,modal_last,179,41,18,6,166,128,16,166,0,24,18,11,36,16
+UK payroll,2023-01,two_stage,179,41,18,6,166,128,27,166,0,24,18,8,36,16
+UK payroll,2023-02,distance,179,41,18,8,138,138,49,138,0,20,18,8,36,12
+UK payroll,2023-02,modal_last,179,41,18,8,138,138,15,138,0,20,18,11,36,14
+UK payroll,2023-02,two_stage,179,41,18,8,138,138,26,138,0,20,18,8,36,14
+UK payroll,2023-03,distance,179,41,18,9,144,147,147,147,3,18,18,5,36,10
+UK payroll,2023-03,modal_last,179,41,18,9,138,138,14,138,0,18,18,7,36,10
+UK payroll,2023-03,two_stage,179,41,18,9,138,138,23,138,0,18,18,5,36,10
+UK payroll,2023-04,distance,179,41,18,9,155,155,118,155,0,18,18,6,36,9
+UK payroll,2023-04,modal_last,179,41,18,9,156,156,11,156,0,18,18,8,36,10
+UK payroll,2023-04,two_stage,179,41,18,9,156,156,22,156,0,18,18,6,36,10
+UK payroll,2023-05,distance,179,41,18,4,116,116,94,116,0,28,18,9,36,16
+UK payroll,2023-05,modal_last,179,41,18,4,116,116,14,116,0,28,18,10,36,18
+UK payroll,2023-05,two_stage,179,41,18,4,116,116,25,116,0,28,18,9,36,18
+UK payroll,2023-06,distance,179,41,18,6,142,142,105,142,0,24,18,7,36,11
+UK payroll,2023-06,modal_last,179,41,18,6,143,143,17,143,0,24,18,10,36,13
+UK payroll,2023-06,two_stage,179,41,18,6,142,142,28,142,0,24,18,7,36,12
+UK payroll,2023-07,distance,179,41,18,5,178,135,114,178,0,26,18,9,36,14
+UK payroll,2023-07,modal_last,179,41,18,5,178,137,15,178,0,26,18,12,36,16
+UK payroll,2023-07,two_stage,179,41,18,5,178,137,27,178,0,26,18,9,36,16
+UK payroll,2023-08,distance,179,41,18,10,139,102,136,139,0,16,18,8,36,10
+UK payroll,2023-08,modal_last,179,41,18,10,139,103,16,139,0,16,18,8,36,11
+UK payroll,2023-08,two_stage,179,41,18,10,139,103,24,139,0,16,18,8,36,11
+UK payroll,2023-09,distance,179,41,18,6,138,138,129,138,0,24,18,10,36,12
+UK payroll,2023-09,modal_last,179,41,18,6,139,139,16,139,0,24,18,11,36,15
+UK payroll,2023-09,two_stage,179,41,18,6,139,139,28,139,0,24,18,10,36,15
+UK payroll,2023-10,distance,179,41,18,8,128,140,140,140,12,20,18,6,36,10
+UK payroll,2023-10,modal_last,179,41,18,8,129,129,16,129,0,20,18,10,36,12
+UK payroll,2023-10,two_stage,179,41,18,8,129,129,26,129,0,20,18,6,36,12
+UK payroll,2023-11,distance,179,41,18,7,142,142,117,142,0,22,18,5,36,12
+UK payroll,2023-11,modal_last,179,41,18,7,142,142,16,142,0,22,18,11,36,13
+UK payroll,2023-11,two_stage,179,41,18,7,142,142,28,142,0,22,18,5,36,13
+UK payroll,2023-12,distance,179,41,18,6,160,160,84,160,0,24,18,4,36,10
+UK payroll,2023-12,modal_last,179,41,18,6,160,160,16,160,0,24,18,11,36,13
+UK payroll,2023-12,two_stage,179,41,18,6,160,160,30,160,0,24,18,4,36,13
+UK payroll,2024-01,distance,179,41,18,4,158,158,80,158,0,28,18,10,36,14
+UK payroll,2024-01,modal_last,179,41,18,4,158,158,18,158,0,28,18,14,36,20
+UK payroll,2024-01,two_stage,179,41,18,4,158,158,29,158,0,28,18,10,36,20
+UK payroll,2024-02,distance,179,41,18,6,173,173,104,173,0,24,18,5,36,9
+UK payroll,2024-02,modal_last,179,41,18,6,173,173,16,173,0,24,18,10,36,12
+UK payroll,2024-02,two_stage,179,41,18,6,173,173,28,173,0,24,18,5,36,11
+UK payroll,2024-03,distance,179,41,18,6,159,157,87,159,0,24,18,7,36,10
+UK payroll,2024-03,modal_last,179,41,18,6,159,157,11,159,0,24,18,10,36,12
+UK payroll,2024-03,two_stage,179,41,18,6,159,157,25,159,0,24,18,7,36,12
+UK payroll,2024-04,distance,179,41,18,5,168,168,110,168,0,26,18,7,36,11
+UK payroll,2024-04,modal_last,179,41,18,5,168,168,15,168,0,26,18,9,36,15
+UK payroll,2024-04,two_stage,179,41,18,5,168,168,29,168,0,26,18,7,36,16
+UK payroll,2024-05,distance,179,41,18,1,178,178,60,178,0,34,18,11,36,20
+UK payroll,2024-05,modal_last,179,41,18,1,178,178,12,178,0,34,18,12,36,20
+UK payroll,2024-05,two_stage,179,41,18,1,178,178,26,178,0,34,18,11,36,20
+UK payroll,2024-06,distance,179,41,18,7,170,138,102,170,0,22,18,6,36,11
+UK payroll,2024-06,modal_last,179,41,18,7,170,138,16,170,0,22,18,11,36,14
+UK payroll,2024-06,two_stage,179,41,18,7,170,138,27,170,0,22,18,6,36,14
+UK payroll,2024-07,distance,179,41,18,5,148,148,92,148,0,26,18,7,36,11
+UK payroll,2024-07,modal_last,179,41,18,5,148,148,18,148,0,26,18,13,36,14
+UK payroll,2024-07,two_stage,179,41,18,5,148,148,27,148,0,26,18,7,36,14
+UK payroll,2024-08,distance,179,41,18,4,161,138,109,161,0,28,18,8,36,14
+UK payroll,2024-08,modal_last,179,41,18,4,161,138,15,161,0,28,18,10,36,15
+UK payroll,2024-08,two_stage,179,41,18,4,161,138,26,161,0,28,18,8,36,15
+UK payroll,2024-09,distance,179,41,18,10,165,165,69,165,0,16,18,5,36,8
+UK payroll,2024-09,modal_last,179,41,18,10,165,165,16,165,0,16,18,8,36,8
+UK payroll,2024-09,two_stage,179,41,18,10,165,165,23,165,0,16,18,5,36,8
+UK payroll,2024-10,distance,179,41,18,5,167,167,61,167,0,26,18,9,36,13
+UK payroll,2024-10,modal_last,179,41,18,5,167,167,13,167,0,26,18,9,36,14
+UK payroll,2024-10,two_stage,179,41,18,5,167,167,25,167,0,26,18,9,36,14
+UK payroll,2024-11,distance,179,41,18,2,162,162,65,162,0,32,18,7,36,13
+UK payroll,2024-11,modal_last,179,41,18,2,162,162,11,162,0,32,18,8,36,14
+UK payroll,2024-11,two_stage,179,41,18,2,162,162,25,162,0,32,18,7,36,14
+UK payroll,2024-12,distance,179,41,18,9,175,157,157,175,0,18,18,8,36,12
+UK payroll,2024-12,modal_last,179,41,18,9,148,148,18,148,0,18,18,9,36,14
+UK payroll,2024-12,two_stage,179,41,18,9,148,148,29,148,0,18,18,8,36,15
+UK payroll,2025-01,distance,179,41,18,6,168,168,83,168,0,24,18,9,36,13
+UK payroll,2025-01,modal_last,179,41,18,6,168,168,13,168,0,24,18,10,36,14
+UK payroll,2025-01,two_stage,179,41,18,6,168,168,24,168,0,24,18,9,36,14
+UK payroll,2025-02,distance,179,41,18,8,113,113,97,113,0,20,18,6,36,11
+UK payroll,2025-02,modal_last,179,41,18,8,116,116,17,116,0,20,18,11,36,12
+UK payroll,2025-02,two_stage,179,41,18,8,116,116,29,116,0,20,18,6,36,12
+UK payroll,2025-03,distance,179,41,18,6,171,170,90,171,0,24,18,7,36,13
+UK payroll,2025-03,modal_last,179,41,18,6,171,170,13,171,0,24,18,10,36,16
+UK payroll,2025-03,two_stage,179,41,18,6,171,170,27,171,0,24,18,7,36,14
+UK payroll,2025-04,distance,179,41,18,5,154,150,137,154,0,26,18,7,36,12
+UK payroll,2025-04,modal_last,179,41,18,5,154,150,13,154,0,26,18,10,36,15
+UK payroll,2025-04,two_stage,179,41,18,5,154,150,26,154,0,26,18,7,36,14
+UK payroll,2025-05,distance,179,41,18,5,157,122,122,157,0,26,18,10,36,11
+UK payroll,2025-05,modal_last,179,41,18,5,157,121,11,157,0,26,18,11,36,12
+UK payroll,2025-05,two_stage,179,41,18,5,157,121,22,157,0,26,18,10,36,12
+UK payroll,2025-06,distance,179,41,18,5,144,144,138,144,0,26,18,8,36,14
+UK payroll,2025-06,modal_last,179,41,18,5,144,144,17,144,0,26,18,10,36,15
+UK payroll,2025-06,two_stage,179,41,18,5,144,144,28,144,0,26,18,8,36,17
+UK payroll,2025-07,distance,179,41,18,4,149,149,79,149,0,28,18,8,36,17
+UK payroll,2025-07,modal_last,179,41,18,4,149,149,17,149,0,28,18,12,36,17
+UK payroll,2025-07,two_stage,179,41,18,4,149,149,28,149,0,28,18,8,36,17
+UK payroll,2025-08,distance,179,41,18,6,177,105,127,177,0,24,18,5,36,11
+UK payroll,2025-08,modal_last,179,41,18,6,177,106,17,177,0,24,18,12,36,15
+UK payroll,2025-08,two_stage,179,41,18,6,177,107,29,177,0,24,18,5,36,14
+US personal income,2018Q1,distance,51,8,5,1,48,39,33,48,0,8,6,1,11,3
+US personal income,2018Q1,modal_last,51,8,5,1,48,39,5,48,0,8,6,4,11,4
+US personal income,2018Q1,two_stage,51,8,5,1,48,39,10,48,0,8,6,1,11,4
+US personal income,2018Q2,distance,51,8,5,1,32,21,32,32,0,8,6,1,11,1
+US personal income,2018Q2,modal_last,51,8,5,1,22,22,5,22,0,8,6,4,11,4
+US personal income,2018Q2,two_stage,51,8,5,1,22,22,9,22,0,8,6,1,11,4
+US personal income,2018Q3,distance,51,8,5,3,20,20,15,20,0,4,6,1,11,2
+US personal income,2018Q3,modal_last,51,8,5,3,20,20,5,20,0,4,6,2,11,2
+US personal income,2018Q3,two_stage,51,8,5,3,20,20,9,20,0,4,6,1,11,2
+US personal income,2018Q4,distance,51,8,5,2,40,38,10,40,0,6,6,3,11,3
+US personal income,2018Q4,modal_last,51,8,5,2,40,38,5,40,0,6,6,3,11,3
+US personal income,2018Q4,two_stage,51,8,5,2,40,38,8,40,0,6,6,3,11,3
+US personal income,2019Q1,distance,51,8,5,1,51,48,15,51,0,8,6,3,11,5
+US personal income,2019Q1,modal_last,51,8,5,1,51,48,5,51,0,8,6,4,11,5
+US personal income,2019Q1,two_stage,51,8,5,1,51,48,9,51,0,8,6,3,11,5
+US personal income,2019Q2,distance,51,8,5,4,26,28,28,28,2,2,6,1,11,1
+US personal income,2019Q2,modal_last,51,8,5,4,28,23,5,28,0,2,6,1,11,1
+US personal income,2019Q2,two_stage,51,8,5,4,27,22,8,27,0,2,6,1,11,1
+US personal income,2019Q3,distance,51,8,5,1,18,18,11,18,0,8,6,4,11,6
+US personal income,2019Q3,modal_last,51,8,5,1,18,18,5,18,0,8,6,4,11,6
+US personal income,2019Q3,two_stage,51,8,5,1,18,18,8,18,0,8,6,4,11,6
+US personal income,2019Q4,distance,51,8,5,3,15,15,13,15,0,4,6,2,11,3
+US personal income,2019Q4,modal_last,51,8,5,3,15,15,5,15,0,4,6,2,11,3
+US personal income,2019Q4,two_stage,51,8,5,3,15,15,8,15,0,4,6,2,11,3
+US personal income,2020Q1,distance,51,8,5,1,36,36,31,36,0,8,6,4,11,5
+US personal income,2020Q1,modal_last,51,8,5,1,36,36,5,36,0,8,6,5,11,6
+US personal income,2020Q1,two_stage,51,8,5,1,36,36,9,36,0,8,6,4,11,6
+US personal income,2020Q2,distance,51,8,5,2,24,24,13,24,0,6,6,1,11,2
+US personal income,2020Q2,modal_last,51,8,5,2,24,24,5,24,0,6,6,3,11,3
+US personal income,2020Q2,two_stage,51,8,5,2,24,24,9,24,0,6,6,1,11,3
+US personal income,2020Q3,distance,51,8,5,3,11,36,36,36,25,4,6,2,11,4
+US personal income,2020Q3,modal_last,51,8,5,3,11,11,5,11,0,4,6,2,11,4
+US personal income,2020Q3,two_stage,51,8,5,3,11,11,10,11,0,4,6,2,11,4
+US personal income,2020Q4,distance,51,8,5,3,8,10,10,10,2,4,6,2,11,4
+US personal income,2020Q4,modal_last,51,8,5,3,10,10,5,10,0,4,6,2,11,4
+US personal income,2020Q4,two_stage,51,8,5,3,10,10,9,10,0,4,6,2,11,4
+US personal income,2021Q1,distance,51,8,5,4,14,30,30,30,16,2,6,0,11,1
+US personal income,2021Q1,modal_last,51,8,5,4,11,11,5,11,0,2,6,1,11,2
+US personal income,2021Q1,two_stage,51,8,5,4,11,11,10,11,0,2,6,0,11,2
+US personal income,2021Q2,distance,51,8,5,4,5,21,21,21,16,2,6,2,11,2
+US personal income,2021Q2,modal_last,51,8,5,4,7,7,5,7,0,2,6,1,11,2
+US personal income,2021Q2,two_stage,51,8,5,4,5,7,7,7,2,2,6,2,11,2
+US personal income,2021Q3,distance,51,8,5,2,21,17,21,21,0,6,6,3,11,4
+US personal income,2021Q3,modal_last,51,8,5,2,20,19,5,20,0,6,6,4,11,4
+US personal income,2021Q3,two_stage,51,8,5,2,20,19,8,20,0,6,6,3,11,4
+US personal income,2021Q4,distance,51,8,5,2,15,23,23,23,8,6,6,3,11,4
+US personal income,2021Q4,modal_last,51,8,5,2,16,16,5,16,0,6,6,3,11,4
+US personal income,2021Q4,two_stage,51,8,5,2,16,16,8,16,0,6,6,3,11,4
+US personal income,2022Q1,distance,51,8,5,2,47,46,10,47,0,6,6,3,11,3
+US personal income,2022Q1,modal_last,51,8,5,2,47,46,5,47,0,6,6,3,11,3
+US personal income,2022Q1,two_stage,51,8,5,2,47,46,7,47,0,6,6,3,11,3
+US personal income,2022Q2,distance,51,8,5,1,45,26,23,45,0,8,6,2,11,3
+US personal income,2022Q2,modal_last,51,8,5,1,45,26,5,45,0,8,6,4,11,4
+US personal income,2022Q2,two_stage,51,8,5,1,45,26,9,45,0,8,6,2,11,4
+US personal income,2022Q3,distance,51,8,5,2,19,19,12,19,0,6,6,4,11,5
+US personal income,2022Q3,modal_last,51,8,5,2,19,19,5,19,0,6,6,4,11,5
+US personal income,2022Q3,two_stage,51,8,5,2,19,19,7,19,0,6,6,4,11,5
+US personal income,2022Q4,distance,51,8,5,3,25,46,46,46,21,4,6,2,11,3
+US personal income,2022Q4,modal_last,51,8,5,3,14,14,5,14,0,4,6,3,11,3
+US personal income,2022Q4,two_stage,51,8,5,3,14,14,9,14,0,4,6,2,11,3
+US personal income,2023Q1,distance,51,8,5,3,36,40,40,40,4,4,6,2,11,2
+US personal income,2023Q1,modal_last,51,8,5,3,38,38,5,38,0,4,6,2,11,3
+US personal income,2023Q1,two_stage,51,8,5,3,38,38,10,38,0,4,6,2,11,3
+US personal income,2023Q2,distance,51,8,5,4,6,45,45,45,39,2,6,2,11,2
+US personal income,2023Q2,modal_last,51,8,5,4,8,8,5,8,0,2,6,1,11,2
+US personal income,2023Q2,two_stage,51,8,5,4,6,8,8,8,2,2,6,2,11,2
+US personal income,2023Q3,distance,51,8,5,2,40,45,45,45,5,6,6,3,11,4
+US personal income,2023Q3,modal_last,51,8,5,2,15,15,5,15,0,6,6,3,11,5
+US personal income,2023Q3,two_stage,51,8,5,2,15,15,10,15,0,6,6,3,11,5
+US personal income,2023Q4,distance,51,8,5,3,16,20,20,20,4,4,6,3,11,3
+US personal income,2023Q4,modal_last,51,8,5,3,8,8,4,8,0,4,6,3,11,4
+US personal income,2023Q4,two_stage,51,8,5,3,7,9,9,9,2,4,6,3,11,4
+US personal income,2024Q1,distance,51,8,5,4,4,19,19,19,15,2,6,2,11,2
+US personal income,2024Q1,modal_last,51,8,5,4,2,4,4,4,2,2,6,2,11,2
+US personal income,2024Q1,two_stage,51,8,5,4,4,8,8,8,4,2,6,2,11,2
+US personal income,2024Q2,distance,51,8,5,2,37,41,41,41,4,6,6,2,11,3
+US personal income,2024Q2,modal_last,51,8,5,2,38,38,5,38,0,6,6,3,11,3
+US personal income,2024Q2,two_stage,51,8,5,2,38,38,9,38,0,6,6,2,11,3
+US personal income,2024Q3,distance,51,8,5,2,34,34,31,34,0,6,6,2,11,3
+US personal income,2024Q3,modal_last,51,8,5,2,35,35,5,35,0,6,6,4,11,4
+US personal income,2024Q3,two_stage,51,8,5,2,35,35,10,35,0,6,6,2,11,4
+US county population,2011,distance,2909,47,291,200,2642,2907,2907,2907,265,182,291,95,582,131
+US county population,2011,modal_last,2909,47,291,200,2288,2288,291,2288,0,182,291,91,582,143
+US county population,2011,two_stage,2909,47,291,200,2288,2288,469,2288,0,182,291,95,582,143
+US county population,2012,distance,2909,47,291,256,2035,2897,2897,2897,862,70,291,56,582,66
+US county population,2012,modal_last,2909,47,291,256,1798,1798,291,1798,0,70,291,35,582,62
+US county population,2012,two_stage,2909,47,291,256,1798,1798,467,1798,0,70,291,56,582,62
+US county population,2013,distance,2909,47,291,241,2490,2889,2889,2889,399,100,291,80,582,92
+US county population,2013,modal_last,2909,47,291,241,2505,2505,291,2505,0,100,291,50,582,88
+US county population,2013,two_stage,2909,47,291,241,2505,2505,473,2505,0,100,291,80,582,88
+US county population,2014,distance,2909,47,291,241,2222,2907,2907,2907,685,100,291,74,582,89
+US county population,2014,modal_last,2909,47,291,241,2247,2247,291,2247,0,100,291,50,582,94
+US county population,2014,two_stage,2909,47,291,241,2247,2247,475,2247,0,100,291,74,582,94
+US county population,2015,distance,2909,47,291,242,2739,2889,2889,2889,150,98,291,78,582,87
+US county population,2015,modal_last,2909,47,291,242,2490,2490,291,2490,0,98,291,49,582,89
+US county population,2015,two_stage,2909,47,291,242,2490,2490,464,2490,0,98,291,78,582,89
+US county population,2016,distance,2909,47,291,239,2331,2797,2797,2797,466,104,291,72,582,92
+US county population,2016,modal_last,2909,47,291,239,2349,2349,291,2349,0,104,291,52,582,94
+US county population,2016,two_stage,2909,47,291,239,2349,2349,462,2349,0,104,291,72,582,94
+US county population,2017,distance,2909,47,291,244,1139,2908,2908,2908,1769,94,291,72,582,90
+US county population,2017,modal_last,2909,47,291,244,1206,1206,291,1206,0,94,291,47,582,88
+US county population,2017,two_stage,2909,47,291,244,1206,1206,469,1206,0,94,291,72,582,88
+US county population,2021,distance,3100,48,310,239,2834,3098,3098,3098,264,142,310,77,620,97
+US county population,2021,modal_last,3100,48,310,239,2846,2846,309,2846,0,142,310,70,620,94
+US county population,2021,two_stage,3100,48,310,239,2846,2846,502,2846,0,142,310,77,620,94
+US county population,2022,distance,3100,48,310,249,1257,3097,3097,3097,1840,122,310,99,620,113
+US county population,2022,modal_last,3100,48,310,249,1334,1334,310,1334,0,122,310,61,620,111
+US county population,2022,two_stage,3100,48,310,249,1334,1334,507,1334,0,122,310,99,620,111
+US county population,2023,distance,3100,48,310,242,2598,3097,3097,3097,499,136,310,93,620,118
+US county population,2023,modal_last,3100,48,310,242,1617,1617,310,1617,0,136,310,68,620,124
+US county population,2023,two_stage,3100,48,310,242,1617,1617,496,1617,0,136,310,93,620,124
+Eastern rainfall,2024-01,distance,64,16,7,7,0,10,10,10,10,0,7,0,13,0
+Eastern rainfall,2024-01,modal_last,64,16,7,7,0,3,3,3,3,0,7,0,13,0
+Eastern rainfall,2024-01,two_stage,64,16,7,7,0,9,9,9,9,0,7,0,13,0
+Eastern rainfall,2024-02,distance,64,16,7,7,0,13,13,13,13,0,7,0,13,0
+Eastern rainfall,2024-02,modal_last,64,16,7,7,0,5,5,5,5,0,7,0,13,0
+Eastern rainfall,2024-02,two_stage,64,16,7,7,0,9,9,9,9,0,7,0,13,0
+Eastern rainfall,2024-03,distance,64,16,7,7,0,11,11,11,11,0,7,0,13,0
+Eastern rainfall,2024-03,modal_last,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Eastern rainfall,2024-03,two_stage,64,16,7,7,0,10,10,10,10,0,7,0,13,0
+Eastern rainfall,2024-04,distance,64,16,7,5,17,33,33,33,16,4,7,3,13,3
+Eastern rainfall,2024-04,modal_last,64,16,7,5,19,19,5,19,0,4,7,2,13,3
+Eastern rainfall,2024-04,two_stage,64,16,7,5,19,19,10,19,0,4,7,3,13,3
+Eastern rainfall,2024-05,distance,64,16,7,5,12,11,12,12,0,4,7,1,13,4
+Eastern rainfall,2024-05,modal_last,64,16,7,5,12,12,5,12,0,4,7,2,13,4
+Eastern rainfall,2024-05,two_stage,64,16,7,5,12,12,8,12,0,4,7,1,13,4
+Eastern rainfall,2024-06,distance,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Eastern rainfall,2024-06,modal_last,64,16,7,7,0,3,3,3,3,0,7,0,13,0
+Eastern rainfall,2024-06,two_stage,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Eastern rainfall,2024-07,distance,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Eastern rainfall,2024-07,modal_last,64,16,7,7,0,3,3,3,3,0,7,0,13,0
+Eastern rainfall,2024-07,two_stage,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Eastern rainfall,2024-08,distance,64,16,7,6,2,6,6,6,4,2,7,2,13,2
+Eastern rainfall,2024-08,modal_last,64,16,7,6,4,4,3,4,0,2,7,2,13,2
+Eastern rainfall,2024-08,two_stage,64,16,7,6,2,6,6,6,4,2,7,2,13,2
+Eastern rainfall,2024-09,distance,64,16,7,7,0,12,12,12,12,0,7,0,13,0
+Eastern rainfall,2024-09,modal_last,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Eastern rainfall,2024-09,two_stage,64,16,7,7,0,8,8,8,8,0,7,0,13,0
+Eastern rainfall,2024-10,distance,64,16,7,4,20,17,20,20,0,6,7,4,13,5
+Eastern rainfall,2024-10,modal_last,64,16,7,4,9,9,5,9,0,6,7,5,13,6
+Eastern rainfall,2024-10,two_stage,64,16,7,4,9,10,10,10,1,6,7,4,13,6
+Eastern rainfall,2024-11,distance,64,16,7,4,10,12,12,12,2,6,7,5,13,6
+Eastern rainfall,2024-11,modal_last,64,16,7,4,11,11,3,11,0,6,7,3,13,6
+Eastern rainfall,2024-11,two_stage,64,16,7,4,11,11,9,11,0,6,7,5,13,6
+Eastern rainfall,2024-12,distance,64,16,7,4,26,27,27,27,1,6,7,2,13,3
+Eastern rainfall,2024-12,modal_last,64,16,7,4,27,27,7,27,0,6,7,3,13,3
+Eastern rainfall,2024-12,two_stage,64,16,7,4,27,27,10,27,0,6,7,2,13,3
+Eastern rainfall,2025-01,distance,64,16,7,5,8,10,10,10,2,4,7,3,13,4
+Eastern rainfall,2025-01,modal_last,64,16,7,5,10,10,3,10,0,4,7,3,13,4
+Eastern rainfall,2025-01,two_stage,64,16,7,5,10,10,9,10,0,4,7,3,13,4
+Eastern rainfall,2025-02,distance,64,16,7,5,8,27,27,27,19,4,7,3,13,4
+Eastern rainfall,2025-02,modal_last,64,16,7,5,11,11,5,11,0,4,7,3,13,4
+Eastern rainfall,2025-02,two_stage,64,16,7,5,11,11,10,11,0,4,7,3,13,4
+Eastern rainfall,2025-03,distance,64,16,7,4,13,27,27,27,14,6,7,4,13,6
+Eastern rainfall,2025-03,modal_last,64,16,7,4,16,16,7,16,0,6,7,3,13,5
+Eastern rainfall,2025-03,two_stage,64,16,7,4,16,16,11,16,0,6,7,4,13,5
+Eastern rainfall,2025-04,distance,64,16,7,6,5,18,18,18,13,2,7,2,13,2
+Eastern rainfall,2025-04,modal_last,64,16,7,6,7,7,5,7,0,2,7,2,13,2
+Eastern rainfall,2025-04,two_stage,64,16,7,6,5,9,9,9,4,2,7,2,13,2
+Eastern rainfall,2025-05,distance,64,16,7,3,15,10,15,15,0,8,7,5,13,7
+Eastern rainfall,2025-05,modal_last,64,16,7,3,17,12,3,17,0,8,7,5,13,7
+Eastern rainfall,2025-05,two_stage,64,16,7,3,11,11,8,11,0,8,7,5,13,8
+Eastern rainfall,2025-06,distance,64,16,7,6,2,7,7,7,5,2,7,2,13,2
+Eastern rainfall,2025-06,modal_last,64,16,7,6,4,4,3,4,0,2,7,2,13,2
+Eastern rainfall,2025-06,two_stage,64,16,7,6,2,7,7,7,5,2,7,2,13,2
+Eastern rainfall,2025-07,distance,64,16,7,6,4,9,9,9,5,2,7,2,13,2
+Eastern rainfall,2025-07,modal_last,64,16,7,6,5,5,3,5,0,2,7,2,13,2
+Eastern rainfall,2025-07,two_stage,64,16,7,6,4,8,8,8,4,2,7,2,13,2
+Eastern rainfall,2025-08,distance,64,16,7,6,3,7,7,7,4,2,7,2,13,2
+Eastern rainfall,2025-08,modal_last,64,16,7,6,5,5,3,5,0,2,7,2,13,2
+Eastern rainfall,2025-08,two_stage,64,16,7,6,3,7,7,7,4,2,7,2,13,2
+Eastern rainfall,2025-09,distance,64,16,7,6,3,11,11,11,8,2,7,2,13,2
+Eastern rainfall,2025-09,modal_last,64,16,7,6,8,8,7,8,0,2,7,1,13,2
+Eastern rainfall,2025-09,two_stage,64,16,7,6,3,9,9,9,6,2,7,2,13,2
+Eastern rainfall,2025-10,distance,64,16,7,6,12,18,18,18,6,2,7,1,13,2
+Eastern rainfall,2025-10,modal_last,64,16,7,6,8,8,7,8,0,2,7,1,13,2
+Eastern rainfall,2025-10,two_stage,64,16,7,6,9,11,11,11,2,2,7,1,13,2
+Eastern rainfall,2025-11,distance,64,16,7,5,9,9,8,9,0,4,7,3,13,4
+Eastern rainfall,2025-11,modal_last,64,16,7,5,9,9,5,9,0,4,7,2,13,4
+Eastern rainfall,2025-11,two_stage,64,16,7,5,9,9,8,9,0,4,7,3,13,4
+Eastern rainfall,2025-12,distance,64,16,7,6,3,9,9,9,6,2,7,2,13,2
+Eastern rainfall,2025-12,modal_last,64,16,7,6,8,8,7,8,0,2,7,1,13,2
+Eastern rainfall,2025-12,two_stage,64,16,7,6,3,9,9,9,6,2,7,2,13,2
+Southern rainfall,2024-01,distance,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Southern rainfall,2024-01,modal_last,64,16,7,7,0,3,3,3,3,0,7,0,13,0
+Southern rainfall,2024-01,two_stage,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Southern rainfall,2024-02,distance,64,16,7,4,14,14,9,14,0,6,7,2,13,5
+Southern rainfall,2024-02,modal_last,64,16,7,4,14,14,5,14,0,6,7,3,13,5
+Southern rainfall,2024-02,two_stage,64,16,7,4,14,14,9,14,0,6,7,2,13,5
+Southern rainfall,2024-03,distance,64,16,7,6,8,8,2,8,0,2,7,1,13,2
+Southern rainfall,2024-03,modal_last,64,16,7,6,8,8,1,8,0,2,7,1,13,2
+Southern rainfall,2024-03,two_stage,64,16,7,6,8,8,2,8,0,2,7,1,13,2
+Southern rainfall,2024-04,distance,64,16,7,2,16,16,14,16,0,10,7,4,13,7
+Southern rainfall,2024-04,modal_last,64,16,7,2,16,16,7,16,0,10,7,5,13,8
+Southern rainfall,2024-04,two_stage,64,16,7,2,16,16,9,16,0,10,7,4,13,8
+Southern rainfall,2024-05,distance,64,16,7,6,12,15,15,15,3,2,7,1,13,2
+Southern rainfall,2024-05,modal_last,64,16,7,6,14,14,5,14,0,2,7,1,13,1
+Southern rainfall,2024-05,two_stage,64,16,7,6,14,14,9,14,0,2,7,1,13,1
+Southern rainfall,2024-06,distance,64,16,7,7,0,16,16,16,16,0,7,0,13,0
+Southern rainfall,2024-06,modal_last,64,16,7,7,0,5,5,5,5,0,7,0,13,0
+Southern rainfall,2024-06,two_stage,64,16,7,7,0,10,10,10,10,0,7,0,13,0
+Southern rainfall,2024-07,distance,64,16,7,7,0,11,11,11,11,0,7,0,13,0
+Southern rainfall,2024-07,modal_last,64,16,7,7,0,3,3,3,3,0,7,0,13,0
+Southern rainfall,2024-07,two_stage,64,16,7,7,0,9,9,9,9,0,7,0,13,0
+Southern rainfall,2024-08,distance,64,16,7,7,0,10,10,10,10,0,7,0,13,0
+Southern rainfall,2024-08,modal_last,64,16,7,7,0,5,5,5,5,0,7,0,13,0
+Southern rainfall,2024-08,two_stage,64,16,7,7,0,8,8,8,8,0,7,0,13,0
+Southern rainfall,2024-09,distance,64,16,7,6,3,22,22,22,19,2,7,2,13,2
+Southern rainfall,2024-09,modal_last,64,16,7,6,9,9,7,9,0,2,7,1,13,2
+Southern rainfall,2024-09,two_stage,64,16,7,6,3,11,11,11,8,2,7,2,13,2
+Southern rainfall,2024-10,distance,64,16,7,7,0,21,21,21,21,0,7,0,13,0
+Southern rainfall,2024-10,modal_last,64,16,7,7,0,7,7,7,7,0,7,0,13,0
+Southern rainfall,2024-10,two_stage,64,16,7,7,0,9,9,9,9,0,7,0,13,0
+Southern rainfall,2024-11,distance,64,16,7,4,19,17,8,19,0,6,7,4,13,5
+Southern rainfall,2024-11,modal_last,64,16,7,4,19,17,3,19,0,6,7,4,13,5
+Southern rainfall,2024-11,two_stage,64,16,7,4,19,17,8,19,0,6,7,4,13,5
+Southern rainfall,2024-12,distance,64,16,7,6,10,17,17,17,7,2,7,1,13,2
+Southern rainfall,2024-12,modal_last,64,16,7,6,8,8,7,8,0,2,7,1,13,2
+Southern rainfall,2024-12,two_stage,64,16,7,6,14,14,11,14,0,2,7,1,13,1
+Southern rainfall,2025-01,distance,64,16,7,6,4,6,6,6,2,2,7,2,13,2
+Southern rainfall,2025-01,modal_last,64,16,7,6,5,5,3,5,0,2,7,2,13,2
+Southern rainfall,2025-01,two_stage,64,16,7,6,4,6,6,6,2,2,7,2,13,2
+Southern rainfall,2025-02,distance,64,16,7,4,16,16,12,16,0,6,7,3,13,5
+Southern rainfall,2025-02,modal_last,64,16,7,4,16,16,5,16,0,6,7,2,13,5
+Southern rainfall,2025-02,two_stage,64,16,7,4,16,16,8,16,0,6,7,3,13,5
+Southern rainfall,2025-03,distance,64,16,7,4,15,11,15,15,0,6,7,2,13,4
+Southern rainfall,2025-03,modal_last,64,16,7,4,13,13,7,13,0,6,7,3,13,6
+Southern rainfall,2025-03,two_stage,64,16,7,4,13,13,10,13,0,6,7,2,13,6
+Southern rainfall,2025-04,distance,64,16,7,3,30,30,18,30,0,8,7,5,13,7
+Southern rainfall,2025-04,modal_last,64,16,7,3,31,31,5,31,0,8,7,4,13,7
+Southern rainfall,2025-04,two_stage,64,16,7,3,31,31,9,31,0,8,7,5,13,7
+Southern rainfall,2025-05,distance,64,16,7,3,14,11,7,14,0,8,7,4,13,7
+Southern rainfall,2025-05,modal_last,64,16,7,3,14,11,3,14,0,8,7,4,13,7
+Southern rainfall,2025-05,two_stage,64,16,7,3,14,11,7,14,0,8,7,4,13,7
+Southern rainfall,2025-06,distance,64,16,7,7,0,16,16,16,16,0,7,0,13,0
+Southern rainfall,2025-06,modal_last,64,16,7,7,0,5,5,5,5,0,7,0,13,0
+Southern rainfall,2025-06,two_stage,64,16,7,7,0,10,10,10,10,0,7,0,13,0
+Southern rainfall,2025-07,distance,64,16,7,7,0,11,11,11,11,0,7,0,13,0
+Southern rainfall,2025-07,modal_last,64,16,7,7,0,3,3,3,3,0,7,0,13,0
+Southern rainfall,2025-07,two_stage,64,16,7,7,0,9,9,9,9,0,7,0,13,0
+Southern rainfall,2025-08,distance,64,16,7,7,0,10,10,10,10,0,7,0,13,0
+Southern rainfall,2025-08,modal_last,64,16,7,7,0,5,5,5,5,0,7,0,13,0
+Southern rainfall,2025-08,two_stage,64,16,7,7,0,8,8,8,8,0,7,0,13,0
+Southern rainfall,2025-09,distance,64,16,7,6,15,20,20,20,5,2,7,1,13,1
+Southern rainfall,2025-09,modal_last,64,16,7,6,18,18,5,18,0,2,7,1,13,1
+Southern rainfall,2025-09,two_stage,64,16,7,6,18,18,11,18,0,2,7,1,13,1
+Southern rainfall,2025-10,distance,64,16,7,4,25,25,16,25,0,6,7,4,13,5
+Southern rainfall,2025-10,modal_last,64,16,7,4,25,25,5,25,0,6,7,3,13,5
+Southern rainfall,2025-10,two_stage,64,16,7,4,25,25,9,25,0,6,7,4,13,5
+Southern rainfall,2025-11,distance,64,16,7,4,11,11,8,11,0,6,7,3,13,6
+Southern rainfall,2025-11,modal_last,64,16,7,4,11,11,5,11,0,6,7,4,13,6
+Southern rainfall,2025-11,two_stage,64,16,7,4,11,11,8,11,0,6,7,3,13,6
+Southern rainfall,2025-12,distance,64,16,7,1,41,41,15,41,0,12,7,3,13,4
+Southern rainfall,2025-12,modal_last,64,16,7,1,41,41,7,41,0,12,7,6,13,6
+Southern rainfall,2025-12,two_stage,64,16,7,1,41,41,9,41,0,12,7,3,13,5
