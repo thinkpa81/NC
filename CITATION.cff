@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying study and identify the exact version of these reproduction materials."
 title: "Aggregate counts can guide inspection order when verifying historical classifications"
 type: software
-version: "261217_v8"
+version: "261217_v9"
 authors:
   - family-names: Jang
     given-names: Soonho

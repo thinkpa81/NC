@@ -1,8 +1,8 @@
 # Aggregate counts can guide inspection order when verifying historical classifications
 
-**Soonho Jang and Eung-Kyo Suh** · Article **261217_v8** · Research software and Source Data **261217_v7**
+**Soonho Jang and Eung-Kyo Suh** · Article **261217_v9** · Research software and Source Data **261217_v7**
 
-The v8 manuscript updates the title, abstract and citations. Its data, analysis code and numerical results are unchanged. The [fixed study snapshot](https://github.com/thinkpa81/NC/tree/a07baba76a9843cdce9f6807c89a34ba90de6ff1/v7) contains the public verification files.
+The v9 manuscript and Supplementary Information clarify how the authors used AI tools and describe their responsibilities. The study data, analysis code and numerical results are unchanged. The [fixed study snapshot](https://github.com/thinkpa81/NC/tree/a07baba76a9843cdce9f6807c89a34ba90de6ff1/v7) contains the public verification files.
 
 Use the [v7 reproduction guide](v7/) and [current Source Data](v7/source_data/) for Supplementary Tables 1–16 and Supplementary Figure 1. Source Data v7 clarifies one column heading in Supplementary Table 14. The three software and plotting archives retain their original `261217_v6` filenames and contents. The [v5 guide](v5/) preserves the earlier table numbers.
 
