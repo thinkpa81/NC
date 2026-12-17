@@ -1,0 +1,5 @@
+# Preserve the exact bytes and line endings of the archived study files.
+source_data/** -text
+software4/** -text
+figure4/** -text
+supplementary_figure1/** -text

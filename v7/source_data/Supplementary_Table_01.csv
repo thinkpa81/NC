@@ -1,0 +1,16 @@
+Roster and source,Order,D,I,C
+"EU, 2026 source",Distance,23,219,219
+"EU, 2026 source",Mode last,76,76,76
+"EU, 2026 source",10% then mode last,23,76,76
+"FY2022, early",Distance,36,"3,121","3,121"
+"FY2022, early",Mode last,432,432,432
+"FY2022, early",10% then mode last,36,584,584
+"FY2022, latest",Distance,"2,645","3,091","3,091"
+"FY2022, latest",Mode last,"2,659","2,659","2,659"
+"FY2022, latest",10% then mode last,"2,670","2,670","2,670"
+"FY2016, rounded",Distance,"3,066","3,062","3,066"
+"FY2016, rounded",Mode last,"3,066","3,064","3,066"
+"FY2016, rounded",10% then mode last,"3,066","3,064","3,066"
+"FY2016, exact",Distance,"3,066","3,062","3,066"
+"FY2016, exact",Mode last,"3,066","3,064","3,066"
+"FY2016, exact",10% then mode last,"3,066","3,064","3,066"

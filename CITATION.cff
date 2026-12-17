@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying study and identify the exact version of these reproduction materials."
 title: "Verifying historical classifications from revised statistics and aggregate counts"
 type: software
-version: "261217_v5"
+version: "261217_v7"
 authors:
   - family-names: Jang
     given-names: Soonho

@@ -14,3 +14,12 @@ __pycache__/
 !/v5/archives/03a_NC_Source_Data_261217_v5.zip
 !/v5/archives/04d_NC_Supplementary_Software_4_261217_v5.zip
 !/v5/archives/06c_NC_Figure_4_Code_261217_v5.zip
+
+/figures_v7/
+/replay_v7/
+/tiny_v7/
+/v7/archives/*.zip
+!/v7/archives/03a_NC_Source_Data_261217_v7.zip
+!/v7/archives/04d_NC_Supplementary_Software_4_261217_v6.zip
+!/v7/archives/06c_NC_Figure_4_Code_261217_v6.zip
+!/v7/archives/06d_NC_Supplementary_Figure_1_Code_261217_v6.zip

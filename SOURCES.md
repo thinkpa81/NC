@@ -1,8 +1,14 @@
 # Source and licence notes
 
+## Version 261217_v7
+
+The [four public archives](v7/archives/) include v7 Source Data and three unchanged software and plotting archives from v6. The [manifest](v7/ARCHIVE_SHA256SUMS.txt) records all 13 archive hashes for provenance. The current [file map](v7/source_data/README.txt) identifies the source of each of the 24 tables and figures. Supplementary Tables 10–12 correspond to v5 Tables 10a–10c, and Tables 13–16 correspond to v5 Tables 11–14. Only the fourth column heading in Supplementary Table 14 has changed after this renumbering. All data values are unchanged. The two plotting archives provide the inputs and scripts for [Figure 4](v7/figure4/) and [Supplementary Figure 1](v7/supplementary_figure1/).
+
+The full numerical replay requires seven additional input archives supplied with the study. See the [reproduction guide](v7/) for commands and scope. The conditions for interpretation and the provider terms below also apply to v7.
+
 ## Version 261217_v5
 
-The [archive manifest](v5/ARCHIVE_SHA256SUMS.txt) records SHA-256 digests for the full study package. The [public subset](v5/archives/) contains current Source Data, Supplementary Software 4 and the Figure 4 plotting code. The [crosswalk](v5/source_data/README.txt) describes the current numbering. The historical Source Data archive nested in Software 4 is an unchanged computational input.
+The [archive manifest](v5/ARCHIVE_SHA256SUMS.txt) records SHA-256 digests for the full study package. The [public subset](v5/archives/) contains v5 Source Data, Supplementary Software 4 and the Figure 4 plotting code. The [crosswalk](v5/source_data/README.txt) describes the v5 numbering. The historical Source Data archive nested in Software 4 is an unchanged computational input.
 
 The paired bounds, separate-order comparison and modal-tie sensitivity were added retrospectively. The economic and rainfall results concern research-defined lists. See the [panel descriptions](v5/software4/research/README_research_lists.md) and [policy calculation notes](v5/software4/policy/README.md). The examination of published rosters masks individual assignments after counting group totals. The checks measure records opened, with no measured administrative costs or payment changes.
 

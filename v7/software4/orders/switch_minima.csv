@@ -1,0 +1,5 @@
+case,places,schedules,min_D,min_C,joint_min_schedules,first_joint_prefix,last_joint_prefix,default_prefix,default_D,default_C,mode_last_D,mode_last_C,distance_D,distance_C
+EU_issued,236,237,23,76,3,23,25,24,23,76,76,76,23,219
+US_issued_FY2022,3132,3131,36,432,1,36,36,314,36,584,432,432,36,3121
+FY2022_latest,3132,3127,2645,2652,1,2645,2645,314,2670,2670,2659,2659,2645,3091
+FY2016_rounded,3066,3066,3066,3066,3066,0,3066,307,3066,3066,3066,3066,3066,3066

@@ -1,0 +1,11 @@
+panel,scope,periods,groups_C_gt_D,size_C_gt_D,size_C_gt_groups_C,n,changes,D,I_groups,I_size,C_groups,C_size,extra_openings
+UK payroll,all,35,2,7,6,6265,836,5455,5152,5557,5470,5594,124
+UK payroll,changed,35,2,7,6,6265,836,5455,5152,5557,5470,5594,124
+US personal income,all,27,13,15,5,1377,140,693,805,918,854,930,76
+US personal income,changed,27,13,15,5,1377,140,693,805,918,854,930,76
+US county population,all,10,10,10,4,29663,1148,22287,29486,29531,29486,29531,45
+US county population,changed,10,10,10,4,29663,1148,22287,29486,29531,29486,29531,45
+Eastern rainfall,all,24,20,23,14,1536,68,172,328,432,337,435,98
+Eastern rainfall,changed,18,14,17,11,1152,68,172,268,354,277,357,80
+Southern rainfall,all,24,13,15,11,1536,86,253,382,464,391,470,79
+Southern rainfall,changed,16,5,7,5,1024,86,253,280,338,289,344,55

@@ -1,0 +1,11 @@
+fy,frame,interval,start,end,cutoff,counties,states,initial,published_fixed,published_new,published_remaining,pooled_fixed,pooled_new,pooled_remaining,minimum,different_location_decisions
+2018,primary,first,2017-09-30,2018-08-31,61453/10000,3133,50,36,13,3,26,13,3,26,5,0
+2018,primary,whole,2017-09-30,terminal,61453/10000,3133,50,120,30,15,105,30,15,105,70,0
+2019,primary,first,2018-08-31,2019-08-31,6,3133,50,28,14,3,17,14,3,17,3,0
+2019,primary,whole,2018-08-31,terminal,6,3133,50,180,15,12,177,15,12,177,131,0
+2020,primary,first,2019-08-31,2020-08-31,6,3133,50,12,3,3,12,3,3,12,0,0
+2020,primary,whole,2019-08-31,terminal,6,3133,50,120,11,7,116,11,7,116,74,0
+2021,primary,first,2020-08-31,2021-08-31,6,3133,50,28,21,1,8,21,1,8,0,0
+2021,primary,whole,2020-08-31,terminal,6,3133,50,88,8,12,92,8,12,92,48,0
+2022,primary,first,2021-04-16,2022-04-30,703/100,3132,50,40,25,9,24,25,9,24,2,0
+2022,primary,whole,2021-04-16,terminal,703/100,3132,50,133,17,13,129,17,13,129,81,0

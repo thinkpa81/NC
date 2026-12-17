@@ -1,0 +1,7 @@
+fiscal_year,source,geography,places,issued,screen_only,issued_only,discrepancies
+FY2016,2017 reconstruction,whole,3066,709,99,20,119
+FY2016,2017 reconstruction,whole or balance,3066,789,43,44,87
+FY2022,early,whole,3132,438,0,1,1
+FY2022,early,whole or balance,3132,452,0,15,15
+FY2022,latest,whole,3132,438,70,64,134
+FY2022,latest,whole or balance,3132,452,69,77,146
