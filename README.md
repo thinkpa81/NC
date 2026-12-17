@@ -1,10 +1,14 @@
-# Verifying historical classifications from revised statistics and aggregate counts
+# Aggregate counts can guide inspection order when verifying historical classifications
 
-**Soonho Jang and Eung-Kyo Suh** · Research software and Source Data · **261217_v7**
+**Soonho Jang and Eung-Kyo Suh** · Article **261217_v8** · Research software and Source Data **261217_v7**
+
+The v8 manuscript updates the title, abstract and citations. Its data, analysis code and numerical results are unchanged. The [fixed study snapshot](https://github.com/thinkpa81/NC/tree/a07baba76a9843cdce9f6807c89a34ba90de6ff1/v7) contains the public verification files.
 
 Use the [v7 reproduction guide](v7/) and [current Source Data](v7/source_data/) for Supplementary Tables 1–16 and Supplementary Figure 1. Source Data v7 clarifies one column heading in Supplementary Table 14. The three software and plotting archives retain their original `261217_v6` filenames and contents. The [v5 guide](v5/) preserves the earlier table numbers.
 
-How many individual records must be checked to establish that a reconstructed list contains no further discrepancies? This study compares two fixed inspection orders on the same unknown list, given exact group counts and free assignment of reference categories within each group. Published European funding decisions and US county designations provide retrospective tests. Exploratory comparisons cover payroll employment, income, population and rainfall.
+Can aggregate counts help choose between two inspection orders before individual decisions are revealed? This study compares two fixed inspection orders on the same unknown list, given exact group counts and free assignment of reference categories within each group. Published European funding decisions and US county designations provide retrospective tests. Exploratory comparisons cover payroll employment, income, population and rainfall.
+
+Under the specified rule for breaking ties, [separate bounds](v7/source_data/Supplementary_Table_11.csv) leave all 13 comparisons unresolved. Comparing the orders on the same list identifies an order guaranteed to require no more checks in eight comparisons. These include one guaranteed tie, six cases favouring immediate deferral or a tie, and one favouring two-stage inspection or a tie. In the other five comparisons either order can finish first.
 
 ## Run the public checks
 
